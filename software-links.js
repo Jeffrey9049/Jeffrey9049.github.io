@@ -36,12 +36,12 @@ window.SCHOLAR_SOFTWARE_RELEASES = {
     },
     "macos": {
       "en": {
-        "url": "https://github.com/Jeffrey9049/Jeffrey9049.github.io/releases/download/mac01/ML-EN-0.8.0.dmg"
+        "url": "https://github.com/Jeffrey9049/Jeffrey9049.github.io/releases/download/mac01/ML-EN-0.12.1.dmg"
       },
       "zh": {
-        "url": "https://github.com/Jeffrey9049/Jeffrey9049.github.io/releases/download/mac01/ML-ZH-0.8.0.dmg"
+        "url": "https://github.com/Jeffrey9049/Jeffrey9049.github.io/releases/download/mac01/ML-ZH-0.12.1.dmg"
       },
-      "version": "0.8.0"
+      "version": "0.12.1"
     }
   }
 };
