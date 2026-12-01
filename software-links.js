@@ -27,12 +27,12 @@ window.SCHOLAR_SOFTWARE_RELEASES = {
   "ml": {
     "windows": {
       "en": {
-        "url": "https://github.com/Jeffrey9049/Jeffrey9049.github.io/releases/download/v0%2C4%2C1/SignLanguage-ML-0.9.0.exe"
+        "url": "https://github.com/Jeffrey9049/Jeffrey9049.github.io/releases/download/v0%2C4%2C1/SignLanguage-ML-0.12.1.exe"
       },
       "zh": {
-        "url": "https://github.com/Jeffrey9049/Jeffrey9049.github.io/releases/download/v0%2C4%2C1/mlzh-0.9.0.exe"
+        "url": "https://github.com/Jeffrey9049/Jeffrey9049.github.io/releases/download/v0%2C4%2C1/mlzh-0.12.1.exe"
       },
-      "version": "0.9.0"
+      "version": "0.12.1"
     },
     "macos": {
       "en": {
