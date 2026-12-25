@@ -46,7 +46,10 @@ h3{font-size:1.12rem;font-weight:650;letter-spacing:-.012em}
 .portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border:1px solid var(--line);background:#e7ebed}
 .portrait figcaption{margin-top:10px;font-size:.75rem;color:var(--soft)}
 .eyebrow{font-size:.79rem;font-weight:650;color:var(--accent);text-transform:uppercase;letter-spacing:.115em;margin:0 0 14px}
-.home-intro .subtitle{font-size:1.16rem;color:var(--accent);margin:14px 0 24px;line-height:1.5}
+.home-intro .subtitle span{position:relative}
+.home-intro .subtitle span + span::before{content:"·";position:absolute;right:100%;width:1em;text-align:center}
+/* Clip the separator when the second field wraps to the left edge. */
+.home-intro .subtitle{display:flex;flex-wrap:wrap;column-gap:1em;overflow:hidden;font-size:1.16rem;color:var(--accent);margin:14px 0 24px;line-height:1.5}
 .home-intro .bio{max-width:650px;font-size:1.025rem;color:#354453}
 .home-intro .bio p:last-child{margin-bottom:0}
 .academic-links{margin:22px 0 0;display:flex;align-items:center;gap:20px;flex-wrap:wrap;font-size:.91rem}
